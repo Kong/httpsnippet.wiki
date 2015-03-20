@@ -2,15 +2,13 @@ Please start by browsing for [available targets](../blob/master/src/targets) and
 
 a target is a simple module with a constructor that accepts two parameters: `source` and `options`, where `source` is the HAR Object to process, and `options` is an optional object with any target specific flags *(used for customizing the output)*.
 
-## Output Targets
-
-output [targets](/src/targets) are simple modules that expose a constructor *(which handles the transformation)* and a meta `info` property.
+###### Example
 
 ```js
-module.exports = function (opts) {
+module.exports = function (source, opts) {
   // optionally process `opts` object for target specific configuration
   // 
-  // process `this.source` object
+  // process `source` object
   // 
   // return processed output as string
 };
