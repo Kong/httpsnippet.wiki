@@ -4,7 +4,7 @@ Currently the following output [targets](../blob/master/src/targets) are support
 
 ### [Native](http://golang.org/pkg/net/http/#NewRequest)
 
-Golang HTTP client request
+> Golang HTTP client request
 
 ###### Options
 
@@ -20,7 +20,7 @@ Golang HTTP client request
 
 ### [Unirest](http://unirest.io/java.html)
 
-Lightweight HTTP Request Client Library
+> Lightweight HTTP Request Client Library
 
 ###### Options
 
@@ -34,7 +34,7 @@ Lightweight HTTP Request Client Library
 
 ### [jQuery.ajax](http://api.jquery.com/jquery.ajax/)
 
-Perform an asynchronous HTTP (Ajax) requests with jQuery
+> Perform an asynchronous HTTP (Ajax) requests with jQuery
 
 ###### Options
 
@@ -44,7 +44,7 @@ Perform an asynchronous HTTP (Ajax) requests with jQuery
 
 ### [XMLHttpRequest](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest)
 
-W3C Standard API that provides scripted client functionality
+> W3C Standard API that provides scripted client functionality
 
 ###### Options
 
@@ -61,7 +61,7 @@ W3C Standard API that provides scripted client functionality
 
 ### [Native](http://nodejs.org/api/http.html#http_http_request_options_callback)
 
-Node.js native HTTP interface
+> Node.js native HTTP interface
 
 ###### Options
 
@@ -71,7 +71,7 @@ Node.js native HTTP interface
 
 ### [Request](https://github.com/request/request)
 
-Simplified HTTP request client
+> Simplified HTTP request client
 
 ###### Options
 
@@ -81,7 +81,7 @@ Simplified HTTP request client
 
 ### [Unirest](http://unirest.io/nodejs.html)
 
-Lightweight HTTP Request Client Library
+> Lightweight HTTP Request Client Library
 
 ###### Options
 
@@ -95,7 +95,7 @@ Lightweight HTTP Request Client Library
 
 ### [NSURLSession](https://developer.apple.com/library/mac/documentation/Foundation/Reference/NSURLSession_class/index.html)
 
-Foundation's NSURLSession request
+> Foundation's NSURLSession request
 
 ###### Options
 
@@ -111,7 +111,7 @@ Foundation's NSURLSession request
 
 ### [CoHTTP](https://github.com/mirage/ocaml-cohttp)
 
-Cohttp is a very lightweight HTTP server using Lwt or Async for OCaml
+> CoHTTP is a very lightweight HTTP server using Lwt or Async for OCaml
 
 ###### Options
 
@@ -125,7 +125,7 @@ Cohttp is a very lightweight HTTP server using Lwt or Async for OCaml
 
 ### [ext-curl](http://php.net/manual/en/book.curl.php)
 
-PHP with ext-curl
+> PHP with ext-curl
 
 ###### Options
 
@@ -141,7 +141,7 @@ PHP with ext-curl
 
 ### [pecl/http v1](http://php.net/manual/en/book.http.php)
 
-PHP with pecl/http v1
+> PHP with pecl/http v1
 
 ###### Options
 
@@ -154,7 +154,7 @@ PHP with pecl/http v1
 
 ### [pecl/http v2](http://devel-m6w6.rhcloud.com/mdref/http)
 
-PHP with pecl/http v2
+> PHP with pecl/http v2
 
 ###### Options
 
@@ -171,7 +171,7 @@ PHP with pecl/http v2
 
 ### [Python 3](https://docs.python.org/3/library/http.client.html)
 
-Python3 HTTP Client
+> Python3 HTTP Client
 
 ### [Requests](http://docs.python-requests.org/en/latest/api/#requests.request)
 
@@ -183,7 +183,7 @@ Requests HTTP library
 
 ### [Native](http://ruby-doc.org/stdlib-2.2.1/libdoc/net/http/rdoc/Net/HTTP.html)
 
-Ruby HTTP client
+> Ruby HTTP client
 
 ----
 
@@ -191,7 +191,7 @@ Ruby HTTP client
 
 ### [cURL](http://curl.haxx.se/)
 
-cURL is a command line tool and library for transferring data with URL syntax
+> cURL is a command line tool and library for transferring data with URL syntax
 
 | Option   | Default | Description                                                              |
 | -------- | ------- | ------------------------------------------------------------------------ |
@@ -200,7 +200,7 @@ cURL is a command line tool and library for transferring data with URL syntax
 
 ### [HTTPie](http://httpie.org)
 
-a CLI, cURL-like tool for humans
+> a CLI, cURL-like tool for humans
 
 | Option        | Default | Description                                                                                                                             |
 | ------------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------- |
@@ -219,7 +219,7 @@ a CLI, cURL-like tool for humans
 
 ### [Wget](https://www.gnu.org/software/wget/)
 
-a free software package for retrieving files using HTTP, HTTPS
+> a free software package for retrieving files using HTTP, HTTPS
 
 | Option    | Default | Description                                                              |
 | --------- | ------- | ------------------------------------------------------------------------ |
@@ -233,7 +233,7 @@ a free software package for retrieving files using HTTP, HTTPS
 
 ### [NSURLSession](https://developer.apple.com/library/mac/documentation/Foundation/Reference/NSURLSession_class/index.html)
 
-Foundation's NSURLSession request
+> Foundation's NSURLSession request
 
 | Option    | Default | Description                                                     |
 | --------- | ------- | --------------------------------------------------------------- |
