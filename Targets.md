@@ -1,4 +1,4 @@
-Currently the following output [targets](../../blob/master/src/targets) are supported:
+Currently the following output [targets](../blob/master/src/targets) are supported:
 
 - Shell
   - [cURL](http://curl.haxx.se/)
