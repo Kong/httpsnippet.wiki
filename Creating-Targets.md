@@ -1,4 +1,4 @@
-Please start by browsing for [available targets](/src/targets) and inspect each implementation.
+Please start by browsing for [available targets](../../blob/master/src/targets) and inspect each implementation.
 
 a target is a simple module with a constructor that accepts two parameters: `source` and `options`, 
 where `source` is the HAR Object to process, and `options` is an optional object with any target 
