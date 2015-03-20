@@ -1,8 +1,28 @@
 Please start by browsing for [available targets](../blob/master/src/targets) and inspect each implementation.
 
-a target is a simple module with a constructor that accepts two parameters: `source` and `options`, 
-where `source` is the HAR Object to process, and `options` is an optional object with any target 
-specific flags *(used for customizing the output)*.
+a target is a simple module with a constructor that accepts two parameters: `source` and `options`, where `source` is the HAR Object to process, and `options` is an optional object with any target specific flags *(used for customizing the output)*.
+
+## Output Targets
+
+output [targets](/src/targets) are simple modules that expose a constructor *(which handles the transformation)* and a meta `info` property.
+
+```js
+module.exports = function (opts) {
+  // optionally process `opts` object for target specific configuration
+  // 
+  // process `this.source` object
+  // 
+  // return processed output as string
+};
+
+module.exports.info = {
+  key: 'curl',
+  title: 'cURL',
+  link: 'http://curl.haxx.se/',
+  description: 'curl is a command line tool and library for transferring data with URL syntax',
+  extname: '.sh'
+};
+```
 
 ### Conversion Rules
 
