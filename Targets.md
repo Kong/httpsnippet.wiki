@@ -240,3 +240,10 @@ Requests HTTP library
 | `indent`  | `  `    | line break & indent output value                                |
 | `pretty`  | `true`  | indent extracted headers/parameters in `NSDictionary` literals  |
 | `timeout` | `10`    | NSURLRequest timeout                                            |
+
+
+## C#
+
+### [RestSharp](http://restsharp.org/)
+
+> Simple REST and HTTP API Client for .NET
