@@ -247,3 +247,9 @@ Requests HTTP library
 ### [RestSharp](http://restsharp.org/)
 
 > Simple REST and HTTP API Client for .NET
+
+## C
+
+### [LibCurl](http://curl.haxx.se/libcurl/)
+
+> A easy-to-use client-side URL transfer library
