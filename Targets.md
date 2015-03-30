@@ -28,6 +28,16 @@ Currently the following output [targets](../blob/master/src/targets) are support
 | --------- | ------- | -------------------------------- |
 | `indent`  | `  `    | line break & indent output value |
 
+### [OkHttp](http://square.github.io/okhttp/)
+
+> An HTTP Request Client Library
+
+###### Options
+
+| Option    | Default | Description                      |
+| --------- | ------- | -------------------------------- |
+| `indent`  | `  `    | line break & indent output value |
+
 ----
 
 ## JavaScript
