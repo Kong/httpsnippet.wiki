@@ -252,7 +252,7 @@ Requests HTTP library
 | `timeout` | `10`    | NSURLRequest timeout                                            |
 
 
-## C**#**
+## C#
 
 ### [RestSharp](http://restsharp.org/)
 
